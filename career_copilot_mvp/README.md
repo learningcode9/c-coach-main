@@ -1,6 +1,10 @@
 # Job-Ready Career Coach MVP
 
 A modern web application that analyzes resumes against job descriptions to provide personalized action plans for becoming job-ready.
+DEMO: https://www.loom.com/share/02333388620d4004b14b74f5126e226c?sid=abb25caa-eedb-41ce-a9c5-18a34544cb4d
+URL: https://job-coach-mvp.onrender.com/
+
+
 
 ## 🎯 Core Value Proposition
 
